@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ObatQu</string>
+    <string name="welcome_title">Selamat Datang</string>
+    <string name="welcome_subtitle">Masuk untuk menikmati fitur-fitur yang kami sediakan, dan tetaplah sehat!</string>
+    <string name="btn_masuk">Masuk Aplikasi</string>
+    <string name="setup_profile_title">Atur Profil Anda</string>
+    <string name="label_nama_panggilan">Nama Panggilan</string>
+    <string name="label_jenis_kelamin">Jenis Kelamin</string>
+    <string name="laki_laki">Laki-laki</string>
+    <string name="perempuan">Perempuan</string>
+    <string name="btn_lanjut">Lanjutkan</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_obat">Daftar Obat</string>
+    <string name="nav_notifikasi">Notifikasi</string>
+    <string name="nav_riwayat">Riwayat</string>
+    <string name="nav_profil">Profil</string>
+
+    <string-array name="bentuk_obat">
+        <item>Pilih Bentuk Obat</item>
+        <item>Kapsul</item>
+        <item>Tablet</item>
+        <item>Suntik</item>
+        <item>Cair</item>
+    </string-array>
+
+    <string-array name="status_makan">
+        <item>Pilih Status</item>
+        <item>Sebelum Makan</item>
+        <item>Sesudah Makan</item>
+        <item>Saat Makan</item>
+        <item>Kapan Saja</item>
+    </string-array>
+
+    <string-array name="nama_bulan">
+        <item>Januari</item>
+        <item>Februari</item>
+        <item>Maret</item>
+        <item>April</item>
+        <item>Mei</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>Agustus</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>Desember</item>
+    </string-array>
+</resources>

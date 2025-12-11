@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🧪 ALARM TEST"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status will appear here..."
+        android:textSize="14sp"
+        android:padding="15dp"
+        android:background="#F0F0F0"
+        android:layout_marginBottom="30dp" />
+
+    <Button
+        android:id="@+id/btn_test_30sec"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⏱️ Test Alarm (30 detik)"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btn_test_1min"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⏰ Test Alarm (1 menit)"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btn_check_alarms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔍 Check Permissions"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btn_cancel_alarms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🗑️ Cancel Test Alarms"
+        android:textSize="16sp"
+        android:backgroundTint="#F44336" />
+
+</LinearLayout>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FA">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#17b1f2"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tambah Obat Baru"
+            android:textSize="20sp"
+            android:textColor="@android:color/white"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Form Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/card_modern"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📋 Informasi Obat"
+                    android:textSize="16sp"
+                    android:textColor="#2C3E50"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="15dp" />
+
+                <EditText
+                    android:id="@+id/et_nama_obat"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:hint="Nama Obat"
+                    android:inputType="text"
+                    android:paddingHorizontal="12dp"
+                    android:background="@drawable/edit_text_modern"
+                    android:layout_marginBottom="12dp" />
+
+                <Spinner
+                    android:id="@+id/spinner_bentuk_obat"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:background="@drawable/spinner_modern"
+                    android:layout_marginBottom="12dp" />
+
+                <EditText
+                    android:id="@+id/et_dosis"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:hint="Dosis (Contoh: 2 kapsul)"
+                    android:inputType="text"
+                    android:paddingHorizontal="12dp"
+                    android:background="@drawable/edit_text_modern"
+                    android:layout_marginBottom="12dp" />
+
+                <EditText
+                    android:id="@+id/et_frekuensi"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:hint="Frekuensi (Contoh: 2 kali per hari)"
+                    android:inputType="text"
+                    android:paddingHorizontal="12dp"
+                    android:background="@drawable/edit_text_modern"
+                    android:layout_marginBottom="12dp" />
+
+                <EditText
+                    android:id="@+id/et_persediaan"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:hint="Persediaan (Contoh: 5)"
+                    android:inputType="number"
+                    android:paddingHorizontal="12dp"
+                    android:background="@drawable/edit_text_modern" />
+            </LinearLayout>
+
+            <!-- Jadwal Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/card_modern"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🕐 Jadwal Minum"
+                    android:textSize="16sp"
+                    android:textColor="#2C3E50"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="15dp" />
+
+                <EditText
+                    android:id="@+id/et_jam_minum"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:hint="Jam Minum (klik untuk pilih)"
+                    android:inputType="none"
+                    android:paddingHorizontal="12dp"
+                    android:background="@drawable/edit_text_modern"
+                    android:focusable="false"
+                    android:layout_marginBottom="12dp"
+                    android:drawableEnd="@drawable/ic_time"
+                    android:drawablePadding="8dp"/>
+
+                <EditText
+                    android:id="@+id/et_tanggal_mulai"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:hint="Tanggal Mulai (klik untuk pilih)"
+                    android:inputType="none"
+                    android:paddingHorizontal="12dp"
+                    android:background="@drawable/edit_text_modern"
+                    android:focusable="false"
+                    android:drawableEnd="@drawable/ic_date"
+                    android:drawablePadding="8dp"/>
+            </LinearLayout>
+
+            <!-- Kondisi Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/card_modern"
+                android:layout_marginBottom="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🍽️ Kondisi Minum"
+                    android:textSize="16sp"
+                    android:textColor="#2C3E50"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="15dp" />
+
+                <Spinner
+                    android:id="@+id/spinner_status_makan"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:background="@drawable/spinner_modern" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_simpan_obat"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="✓ Simpan Obat"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_modern"
+                android:textAllCaps="false"
+                android:layout_marginBottom="20dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

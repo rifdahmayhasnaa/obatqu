@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="#F8F9FA">
+
+    <ImageView
+        android:id="@+id/profile_pic"
+        android:layout_width="185dp"
+        android:layout_height="149dp"
+        android:contentDescription="Profile"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_profile_default" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Atur Profil Anda"
+        android:textSize="28sp"
+        android:textColor="#004aad"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"
+        android:layout_marginTop="30dp"/>
+
+    <EditText
+        android:id="@+id/et_nama_panggilan"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Masukkan Nama Panggilan"
+        android:inputType="text"
+        android:paddingHorizontal="12dp"
+        android:background="@drawable/edit_text_modern"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pilih Jenis Kelamin"
+        android:textSize="16sp"
+        android:textColor="#2C3E50"
+        android:textStyle="bold"
+        android:layout_marginBottom="15dp" />
+
+    <RadioGroup
+        android:id="@+id/rg_jenis_kelamin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="30dp">
+
+        <RadioButton
+            android:id="@+id/rb_laki_laki"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👨 Laki-laki"
+            android:layout_marginRight="30dp"
+            android:buttonTint="@drawable/radio_button_selector"
+            android:textColor="@color/radio_button_text_color" />
+
+        <RadioButton
+            android:id="@+id/rb_perempuan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👩 Perempuan"
+            android:buttonTint="@drawable/radio_button_selector"
+            android:textColor="@color/radio_button_text_color" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btn_lanjut"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Lanjutkan"
+        android:textSize="18sp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/button_modern"
+        android:textAllCaps="false" />
+</LinearLayout>

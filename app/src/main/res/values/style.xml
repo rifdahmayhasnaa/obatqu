@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Style yang sudah ada sebelumnya -->
+    <!-- ... -->
+
+    <!-- Tambahkan style ini -->
+    <style name="SwitchTextAppearance" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+</resources>

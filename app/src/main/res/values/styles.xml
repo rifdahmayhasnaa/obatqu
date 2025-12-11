@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.ObatQu" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorPrimaryVariant">@color/blue_dark</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/cyan_light</item>
+        <item name="colorSecondaryVariant">@color/blue_accent</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/blue_dark</item>
+
+        <!-- Error color -->
+        <item name="colorError">@color/red_error</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/text_dark</item>
+        <item name="android:textColorSecondary">@color/text_medium</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">@color/bg_light</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="TextViewTitle">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextViewHeading">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextViewBody">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_light</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="ButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:padding">12dp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:gravity">center</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="backgroundTint">@color/blue_primary</item>
+    </style>
+</resources>
